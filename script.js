@@ -1,1 +1,3 @@
-const slides=document.querySelectorAll('.slide'),dots=document.querySelectorAll('.dots button');let current=0;function show(n){current=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===current));dots.forEach((d,i)=>d.classList.toggle('on',i===current));document.querySelector('.count').innerHTML=`0${current+1} <i>/</i> 03`}document.querySelector('.next').onclick=()=>show(current+1);document.querySelector('.prev').onclick=()=>show(current-1);dots.forEach((d,i)=>d.onclick=()=>show(i));setInterval(()=>show(current+1),6000);
+document.querySelector('.menu').addEventListener('click', () => {
+  document.querySelector('.nav nav').classList.toggle('open');
+});
